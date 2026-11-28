@@ -37,11 +37,11 @@
 
 | Company | Role | Location | Start Term | Application Status | Link |
 |---|---|---|---|---|---|
+| Tapestry | Summer Global Supply Chain and Product Development Operations Internship | New York City, NY (Hudson Yards) | June 1, 2027 – August 6, 2027 | 🟢 Open | https://tapestry.wd108.myworkdayjobs.com/en-US/Tapestry_Careers/job/Summer-Global-Supply-Chain-and-Product-Development-Operations-Internship_JR20963 |
 | Amazon | Business Analyst Intern – Summer 2027 | Varies | Summer 2027 | 🟢 Open | https://amazon.jobs/en/jobs/10575250/business-analyst-intern-summer-2027 |
 | Intuit | Summer 2027: Business Data Analyst Intern, Strategy & Planning | Mountain View, CA |  | 🟢 Open | https://jobs.intuit.com/job/mountain-view/summer-2027-business-data-analyst-intern-strategy-and-planning/27595/101410847360 |
 | Robinhood | Associate Product Manager (New Grad) | New York, NY | July 2027 | 🟢 Open | https://job-boards.greenhouse.io/robinhood/jobs/8199973 |
 | Tesla | Internship, Technical Program Manager, Cell Manufacturing (Winter/Spring 2027) | Fremont, CA | Winter/Spring 2027 | 🟢 Open | https://www.tesla.com/careers/search/job/internship-technical-program-manager-cell-manufacturing-winter-spring-2027-280290 |
-| Intuit | Summer 2027: Technical Program Manager (TPM) Intern | Mountain View, CA; Atlanta, GA; San Diego, CA | May 17, 2027,June 14, 2027 | 🟢 Open | https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664 |
 
 <!-- RECENT_OPPORTUNITIES_END -->
 
