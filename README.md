@@ -37,11 +37,11 @@
 
 | Company | Role | Location | Start Term | Application Status | Link |
 |---|---|---|---|---|---|
+| Tesla | Internship, Technical Program Manager, Cell Manufacturing (Winter/Spring 2027) | Fremont, CA | Winter/Spring 2027 | 🟢 Open | https://www.tesla.com/careers/search/job/internship-technical-program-manager-cell-manufacturing-winter-spring-2027-280290 |
 | Intuit | Summer 2027: Technical Program Manager (TPM) Intern | Mountain View, CA; Atlanta, GA; San Diego, CA | May 17, 2027,June 14, 2027 | 🟢 Open | https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664 |
 | Meta | Technical Program Manager Intern, Reality Labs — 2027 | Menlo Park, CA | Summer 2027 | 🟢 Open | https://www.metacareers.com/profile/job_details/1649069223327170/ |
 | New York Life | 2027 Business Strategy & Operations Summer Internship | New York, NY; White Plains, NY; Jersey City, NJ | Summer 2027 | 🟢 Open | https://careers.newyorklife.com/careers/job/44683320-2027-business-strategy-operations-summer-internship-new-york-new-york-united-states?domain=newyorklife.com&microsite=newyorklife.com |
 | WHOOP | Product Designer Co-Op, Growth | Boston, Massachusetts | Spring 2027 | 🟢 Open | https://jobs.ashbyhq.com/whoop/c1b719e5-6023-407a-a736-233ac032414b |
-| WHOOP | Product Operations Co-op | Boston, Massachusetts | Spring 2027 | 🟢 Open | https://jobs.ashbyhq.com/whoop/41e12685-fa28-4902-aba6-1d3e7e470a7b |
 
 <!-- RECENT_OPPORTUNITIES_END -->
 
@@ -81,11 +81,11 @@ See Full List HERE: [opportunities/program-management.md](opportunities/program-
 
 | Company | Role | Location | Start Term | Application Status | Link |
 |---|---|---|---|---|---|
+| Tesla | Internship, Technical Program Manager, Cell Manufacturing (Winter/Spring 2027) | Fremont, CA | Winter/Spring 2027 | 🟢 Open | https://www.tesla.com/careers/search/job/internship-technical-program-manager-cell-manufacturing-winter-spring-2027-280290 |
 | Intuit | Summer 2027: Technical Program Manager (TPM) Intern | Mountain View, CA; Atlanta, GA; San Diego, CA | May 17, 2027,June 14, 2027 | 🟢 Open | https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664 |
 | Meta | Technical Program Manager Intern, Reality Labs — 2027 | Menlo Park, CA | Summer 2027 | 🟢 Open | https://www.metacareers.com/profile/job_details/1649069223327170/ |
 | WHOOP | Program Management Co-Op | Boston, Massachusetts | Spring 2027 | 🟢 Open | https://jobs.ashbyhq.com/whoop/09c888d5-3a2a-4d48-9e44-f28709611a06 |
 | AMD | 2027 Undergrad Program Management Intern/Co-op | Austin, Texas | Spring/Summer 2027,Summer 2027,Summer/Fall 2027 | 🟢 Open | https://careers.amd.com/careers-home/jobs/92880 |
-| Microsoft | Technical Program Manager: Internship Opportunities | United States, Washington, Redmond | Summer 2027 | 🟢 Open | https://apply.careers.microsoft.com/careers/job/1970393556953114?domain=microsoft.com&hl=en |
 
 <!-- PROGRAM_MANAGEMENT_END -->
 
