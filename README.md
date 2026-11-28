@@ -37,11 +37,11 @@
 
 | Company | Role | Location | Start Term | Application Status | Link |
 |---|---|---|---|---|---|
+| Amazon | Business Analyst Intern – Summer 2027 | Varies | Summer 2027 | 🟢 Open | https://amazon.jobs/en/jobs/10575250/business-analyst-intern-summer-2027 |
+| Intuit | Summer 2027: Business Data Analyst Intern, Strategy & Planning | Mountain View, CA |  | 🟢 Open | https://jobs.intuit.com/job/mountain-view/summer-2027-business-data-analyst-intern-strategy-and-planning/27595/101410847360 |
+| Robinhood | Associate Product Manager (New Grad) | New York, NY | July 2027 | 🟢 Open | https://job-boards.greenhouse.io/robinhood/jobs/8199973 |
 | Tesla | Internship, Technical Program Manager, Cell Manufacturing (Winter/Spring 2027) | Fremont, CA | Winter/Spring 2027 | 🟢 Open | https://www.tesla.com/careers/search/job/internship-technical-program-manager-cell-manufacturing-winter-spring-2027-280290 |
 | Intuit | Summer 2027: Technical Program Manager (TPM) Intern | Mountain View, CA; Atlanta, GA; San Diego, CA | May 17, 2027,June 14, 2027 | 🟢 Open | https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664 |
-| Meta | Technical Program Manager Intern, Reality Labs — 2027 | Menlo Park, CA | Summer 2027 | 🟢 Open | https://www.metacareers.com/profile/job_details/1649069223327170/ |
-| New York Life | 2027 Business Strategy & Operations Summer Internship | New York, NY; White Plains, NY; Jersey City, NJ | Summer 2027 | 🟢 Open | https://careers.newyorklife.com/careers/job/44683320-2027-business-strategy-operations-summer-internship-new-york-new-york-united-states?domain=newyorklife.com&microsite=newyorklife.com |
-| WHOOP | Product Designer Co-Op, Growth | Boston, Massachusetts | Spring 2027 | 🟢 Open | https://jobs.ashbyhq.com/whoop/c1b719e5-6023-407a-a736-233ac032414b |
 
 <!-- RECENT_OPPORTUNITIES_END -->
 
@@ -109,11 +109,11 @@ See Full List HERE: [opportunities/product-adjacent-other.md](opportunities/prod
 
 | Company | Role | Location | Start Term | Application Status | Link |
 |---|---|---|---|---|---|
+| Amazon | Business Analyst Intern – Summer 2027 | Varies | Summer 2027 | 🟢 Open | https://amazon.jobs/en/jobs/10575250/business-analyst-intern-summer-2027 |
+| Intuit | Summer 2027: Business Data Analyst Intern, Strategy & Planning | Mountain View, CA |  | 🟢 Open | https://jobs.intuit.com/job/mountain-view/summer-2027-business-data-analyst-intern-strategy-and-planning/27595/101410847360 |
 | New York Life | 2027 Business Strategy & Operations Summer Internship | New York, NY; White Plains, NY; Jersey City, NJ | Summer 2027 | 🟢 Open | https://careers.newyorklife.com/careers/job/44683320-2027-business-strategy-operations-summer-internship-new-york-new-york-united-states?domain=newyorklife.com&microsite=newyorklife.com |
 | WHOOP | Product Designer Co-Op, Growth | Boston, Massachusetts | Spring 2027 | 🟢 Open | https://jobs.ashbyhq.com/whoop/c1b719e5-6023-407a-a736-233ac032414b |
 | AMD | INTERNSHIPS AND CO-OPS RELEASED AUGUST 21ST | Varies | Spring 2027,Summer 2027 | 🟢 Open | https://careers.amd.com/careers-home/jobs |
-| AMD | 2027 Undergrad Product Development Engineering Intern/Co-op | Santa Clara, California; San Jose, California | Spring 2027,Summer 2027 | 🟢 Open | closest to PM so far: https://careers.amd.com/careers-home/jobs/91227?lang=en-us |
-| Capital One | Business Analyst Intern - Summer 2027 | McLean, Virginia; Richmond, Virginia; Plano, Texas; New York, New York; Chicago, Illinois | Summer 2027 | ‼️Closing Soon‼️ They only take applications minimum 5 days! | https://www.capitalonecareers.com/job/mclean/business-analyst-intern-summer-2027/31238/99109660512 |
 
 <!-- PRODUCT_ADJACENT_OTHER_END -->
 
@@ -127,11 +127,11 @@ See Full List HERE: [opportunities/new-grad.md](opportunities/new-grad.md)
 
 | Company | Role | Location | Start Term | Application Status | Link |
 |---|---|---|---|---|---|
+| Robinhood | Associate Product Manager (New Grad) | New York, NY | July 2027 | 🟢 Open | https://job-boards.greenhouse.io/robinhood/jobs/8199973 |
 | Micron | New College Grad - Business Analyst, Digital Workplace | Boise, Idaho, United States of America | Not explicitly stated, assume Summer 2027 | 🟢 Open | https://careers.micron.com/careers/job/43648581?domain=micron.com&hl=en |
 | Micron | New College Grad - Product Manager, HBM | Boise, Idaho, United States of America | Not explicitly stated, assume Summer 2027 | 🟢 Open | https://careers.micron.com/careers/job/41945073 |
 | Micron | New College Grad - Supply Chain Planner | Boise, Idaho, United States of America | Not explicitly stated, assume Summer 2027 | 🟢 Open | https://careers.micron.com/careers/job/43071101?domain=micron.com&hl=en |
 | salesforce | Associate Product Manager (starting summer 2027) | California - San Francisco | Summer 2027 | 🟢 Open | https://www.salesforce.com/company/careers/jobs/JR351508/associate-product-manager-starting-summer-2027/ |
-| databricks | Associate Product Manager, New Grad | Bellevue, WA; Mountain View, CA; San Francisco, CA | 2027 Start | 🟢 Open | https://www.databricks.com/company/careers/university-recruiting/associate-product-manager-new-grad-2027-start-7586263002 |
 
 <!-- NEW_GRAD_END -->
 
