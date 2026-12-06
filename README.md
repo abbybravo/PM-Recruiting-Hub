@@ -37,11 +37,11 @@
 
 | Company | Role | Location | Start Term | Application Status | Link |
 |---|---|---|---|---|---|
+| Intuit | Summer 2027: MBA Product Strategy & Business Operations Intern, SMB and Business Platform | Mountain View, CA | May 17, 2027,June 14, 2027 | 🟢 Open | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-strategy-and-business-operations-intern-smb-and-business-platform/27595/101313096064 |
+| TikTok | Product Operations Intern (PGC) - 2027 Summer | Los Angeles, CA | Summer 2027 | 🟢 Open | https://lifeattiktok.com/search/7673361736079329541 |
 | Tapestry | Summer Global Supply Chain and Product Development Operations Internship | New York City, NY (Hudson Yards) | June 1, 2027 – August 6, 2027 | 🟢 Open | https://tapestry.wd108.myworkdayjobs.com/en-US/Tapestry_Careers/job/Summer-Global-Supply-Chain-and-Product-Development-Operations-Internship_JR20963 |
 | Amazon | Business Analyst Intern – Summer 2027 | Varies | Summer 2027 | 🟢 Open | https://amazon.jobs/en/jobs/10575250/business-analyst-intern-summer-2027 |
 | Intuit | Summer 2027: Business Data Analyst Intern, Strategy & Planning | Mountain View, CA |  | 🟢 Open | https://jobs.intuit.com/job/mountain-view/summer-2027-business-data-analyst-intern-strategy-and-planning/27595/101410847360 |
-| Robinhood | Associate Product Manager (New Grad) | New York, NY | July 2027 | 🟢 Open | https://job-boards.greenhouse.io/robinhood/jobs/8199973 |
-| Tesla | Internship, Technical Program Manager, Cell Manufacturing (Winter/Spring 2027) | Fremont, CA | Winter/Spring 2027 | 🟢 Open | https://www.tesla.com/careers/search/job/internship-technical-program-manager-cell-manufacturing-winter-spring-2027-280290 |
 
 <!-- RECENT_OPPORTUNITIES_END -->
 
@@ -109,11 +109,11 @@ See Full List HERE: [opportunities/product-adjacent-other.md](opportunities/prod
 
 | Company | Role | Location | Start Term | Application Status | Link |
 |---|---|---|---|---|---|
+| Intuit | Summer 2027: MBA Product Strategy & Business Operations Intern, SMB and Business Platform | Mountain View, CA | May 17, 2027,June 14, 2027 | 🟢 Open | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-strategy-and-business-operations-intern-smb-and-business-platform/27595/101313096064 |
 | Amazon | Business Analyst Intern – Summer 2027 | Varies | Summer 2027 | 🟢 Open | https://amazon.jobs/en/jobs/10575250/business-analyst-intern-summer-2027 |
 | Intuit | Summer 2027: Business Data Analyst Intern, Strategy & Planning | Mountain View, CA |  | 🟢 Open | https://jobs.intuit.com/job/mountain-view/summer-2027-business-data-analyst-intern-strategy-and-planning/27595/101410847360 |
 | New York Life | 2027 Business Strategy & Operations Summer Internship | New York, NY; White Plains, NY; Jersey City, NJ | Summer 2027 | 🟢 Open | https://careers.newyorklife.com/careers/job/44683320-2027-business-strategy-operations-summer-internship-new-york-new-york-united-states?domain=newyorklife.com&microsite=newyorklife.com |
 | WHOOP | Product Designer Co-Op, Growth | Boston, Massachusetts | Spring 2027 | 🟢 Open | https://jobs.ashbyhq.com/whoop/c1b719e5-6023-407a-a736-233ac032414b |
-| AMD | INTERNSHIPS AND CO-OPS RELEASED AUGUST 21ST | Varies | Spring 2027,Summer 2027 | 🟢 Open | https://careers.amd.com/careers-home/jobs |
 
 <!-- PRODUCT_ADJACENT_OTHER_END -->
 
