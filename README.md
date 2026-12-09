@@ -37,6 +37,7 @@
 
 | Company | Role | Location | Start Term | Application Status | Link |
 |---|---|---|---|---|---|
+| Applied Materials | Business Operations & Strategy Project Manager, New College Grad | Santa Clara, CA | Not explicitly stated | 🟢 Open | https://careers.appliedmaterials.com/careers/job/790319371351?domain=appliedmaterials.com&hl=en |
 | Intuit | Summer 2027: MBA Product Strategy & Business Operations Intern, SMB and Business Platform | Mountain View, CA | May 17, 2027,June 14, 2027 | 🟢 Open | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-strategy-and-business-operations-intern-smb-and-business-platform/27595/101313096064 |
 | TikTok | Product Operations Intern (PGC) - 2027 Summer | Los Angeles, CA | Summer 2027 | 🟢 Open | https://lifeattiktok.com/search/7673361736079329541 |
 | Tapestry | Summer Global Supply Chain and Product Development Operations Internship | New York City, NY (Hudson Yards) | June 1, 2027 – August 6, 2027 | 🟢 Open | https://tapestry.wd108.myworkdayjobs.com/en-US/Tapestry_Careers/job/Summer-Global-Supply-Chain-and-Product-Development-Operations-Internship_JR20963 |
@@ -127,6 +128,7 @@ See Full List HERE: [opportunities/new-grad.md](opportunities/new-grad.md)
 
 | Company | Role | Location | Start Term | Application Status | Link |
 |---|---|---|---|---|---|
+| Applied Materials | Business Operations & Strategy Project Manager, New College Grad | Santa Clara, CA | Not explicitly stated | 🟢 Open | https://careers.appliedmaterials.com/careers/job/790319371351?domain=appliedmaterials.com&hl=en |
 | Robinhood | Associate Product Manager (New Grad) | New York, NY | July 2027 | 🟢 Open | https://job-boards.greenhouse.io/robinhood/jobs/8199973 |
 | Micron | New College Grad - Business Analyst, Digital Workplace | Boise, Idaho, United States of America | Not explicitly stated, assume Summer 2027 | 🟢 Open | https://careers.micron.com/careers/job/43648581?domain=micron.com&hl=en |
 | Micron | New College Grad - Product Manager, HBM | Boise, Idaho, United States of America | Not explicitly stated, assume Summer 2027 | 🟢 Open | https://careers.micron.com/careers/job/41945073 |
