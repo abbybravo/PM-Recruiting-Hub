@@ -40,8 +40,8 @@
 | Intuit | Summer 2027 Product Manager Intern | Mountain View, CA; San Diego, CA | May 17, 2027 (Cohort 1),June 14, 2027 (Cohort 2) | 🟢 Open | https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632 |
 | Rivian and Volkswagen Group Technologies | Technical Program Management Intern (Summer 2027) | United States | Summer 2027 | 🟢 Open | https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa |
 | Robinhood | Business Analyst Intern (Summer 2027) | Washington, DC | Summer 2027 | 🟢 Open | https://job-boards.greenhouse.io/robinhood/jobs/8123238 |
-| Applied Materials | Business Operations & Strategy Project Manager, New College Grad | Santa Clara, CA |  | 🟢 Open | https://careers.appliedmaterials.com/careers/job/790319371351?domain=appliedmaterials.com&hl=en |
-| Intuit | Summer 2027: MBA Product Strategy & Business Operations Intern, SMB and Business Platform | Mountain View, CA | May 17, 2027,June 14, 2027 | 🟢 Open | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-strategy-and-business-operations-intern-smb-and-business-platform/27595/101313096064 |
+| Danone | Summer 2027: Product Development Intern, UG | Louisville; White Plains | Summer 2027 | 🟢 Open | https://careers.danone.com/en-global/jobs/summer-2027-product-development-intern-ug-27383-en-us.html |
+| Q2 | 2027 Summer Internship - Product Operations | Austin, TX | Summer 2027 | 🟢 Open | https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-Texas/XMLNAME-2027-Summer-Internship---Product-Operations_REQ-12904-1 |
 
 <!-- RECENT_OPPORTUNITIES_END -->
 
@@ -110,10 +110,10 @@ See Full List HERE: [opportunities/product-adjacent-other.md](opportunities/prod
 | Company | Role | Location | Start Term | Application Status | Link |
 |---|---|---|---|---|---|
 | Robinhood | Business Analyst Intern (Summer 2027) | Washington, DC | Summer 2027 | 🟢 Open | https://job-boards.greenhouse.io/robinhood/jobs/8123238 |
+| Danone | Summer 2027: Product Development Intern, UG | Louisville; White Plains | Summer 2027 | 🟢 Open | https://careers.danone.com/en-global/jobs/summer-2027-product-development-intern-ug-27383-en-us.html |
 | Intuit | Summer 2027: MBA Product Strategy & Business Operations Intern, SMB and Business Platform | Mountain View, CA | May 17, 2027,June 14, 2027 | 🟢 Open | https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-strategy-and-business-operations-intern-smb-and-business-platform/27595/101313096064 |
 | Amazon | Business Analyst Intern – Summer 2027 | Varies | Summer 2027 | 🟢 Open | https://amazon.jobs/en/jobs/10575250/business-analyst-intern-summer-2027 |
 | Intuit | Summer 2027: Business Data Analyst Intern, Strategy & Planning | Mountain View, CA |  | 🟢 Open | https://jobs.intuit.com/job/mountain-view/summer-2027-business-data-analyst-intern-strategy-and-planning/27595/101410847360 |
-| New York Life | 2027 Business Strategy & Operations Summer Internship | New York, NY; White Plains, NY; Jersey City, NJ | Summer 2027 | 🟢 Open | https://careers.newyorklife.com/careers/job/44683320-2027-business-strategy-operations-summer-internship-new-york-new-york-united-states?domain=newyorklife.com&microsite=newyorklife.com |
 
 <!-- PRODUCT_ADJACENT_OTHER_END -->
 
