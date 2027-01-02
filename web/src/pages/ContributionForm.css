@@ -1,0 +1,318 @@
+
+.contribution-page {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 34px 5% 90px;
+  color: #172c3b;
+}
+
+.contribution-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 28px;
+  border-bottom: 1px solid #d7e1e6;
+}
+
+.contribution-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #647987;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.contribution-topline > span {
+  color: #2865a0;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.contribution-hero {
+  max-width: 850px;
+  padding: 90px 0 65px;
+}
+
+.contribution-hero h1,
+.contribution-success h1 {
+  margin: 22px 0;
+  font-size: clamp(42px, 6vw, 76px);
+  line-height: 1.04;
+  letter-spacing: -0.055em;
+}
+
+.contribution-hero h1 span,
+.contribution-success h1 span {
+  color: #2865a0;
+}
+
+.contribution-hero > p,
+.contribution-success > p {
+  max-width: 610px;
+  color: #647987;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.contribution-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.contribution-form-section {
+  padding: 34px;
+  border: 1px solid #d7e1e6;
+  background: #fff;
+}
+
+.contribution-section-heading > span {
+  color: #2865a0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.contribution-section-heading h2 {
+  margin: 12px 0 8px;
+  font-size: 28px;
+}
+
+.contribution-section-heading p {
+  margin: 0;
+  color: #647987;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.contribution-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 23px 25px;
+  margin-top: 32px;
+}
+
+.contribution-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.contribution-field > span {
+  color: #344d5d;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.contribution-field input,
+.contribution-field select,
+.contribution-field textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid #d7e1e6;
+  border-radius: 0;
+  background: #f8fafb;
+  color: #172c3b;
+  font: inherit;
+  font-size: 13px;
+}
+
+.contribution-field textarea {
+  min-height: 150px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.contribution-field input:focus,
+.contribution-field select:focus,
+.contribution-field textarea:focus {
+  outline: 2px solid #2865a0;
+  outline-offset: 1px;
+}
+
+.contribution-field input::placeholder,
+.contribution-field textarea::placeholder {
+  color: #94a3ad;
+}
+
+.contribution-field-full {
+  grid-column: 1 / -1;
+}
+
+.contribution-field small,
+.contribution-checkbox small {
+  color: #647987;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.contribution-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-top: 26px;
+  cursor: pointer;
+}
+
+.contribution-checkbox input {
+  width: 17px;
+  height: 17px;
+  margin: 2px 0 0;
+  accent-color: #2865a0;
+  flex-shrink: 0;
+}
+
+.contribution-checkbox span {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contribution-checkbox strong {
+  color: #172c3b;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.contribution-consent {
+  padding-top: 22px;
+  border-top: 1px solid #d7e1e6;
+}
+
+.contribution-privacy-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  max-width: 750px;
+  color: #647987;
+}
+
+.contribution-privacy-note svg {
+  flex-shrink: 0;
+  color: #2865a0;
+}
+
+.contribution-privacy-note p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.contribution-error {
+  margin: 0;
+  color: #a33d3d;
+  font-size: 13px;
+}
+
+.contribution-submit-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 10px;
+}
+
+.contribution-submit-row > span {
+  color: #647987;
+  font-size: 11px;
+}
+
+.contribution-submit-button,
+.contribution-primary-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 21px;
+  border: none;
+  border-radius: 0;
+  background: #102d46;
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.contribution-submit-button:hover,
+.contribution-primary-link:hover {
+  background: #2865a0;
+}
+
+.contribution-success {
+  max-width: 780px;
+  padding: 110px 0;
+}
+
+.contribution-success-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  margin-bottom: 32px;
+  background: #e8f0f5;
+  color: #2865a0;
+}
+
+.contribution-success > p {
+  margin-bottom: 30px;
+}
+
+@media (max-width: 700px) {
+  .contribution-page {
+    padding: 25px 5% 60px;
+  }
+
+  .contribution-hero {
+    padding: 60px 0 40px;
+  }
+
+  .contribution-form-section {
+    padding: 23px;
+  }
+
+  .contribution-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .contribution-field-full {
+    grid-column: auto;
+  }
+
+  .contribution-submit-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .contribution-submit-button {
+    width: 100%;
+  }
+}
+
+
+.contribution-category-hint {
+  grid-column: 1 / -1;
+  padding: 18px 20px;
+  background: #edf4f6;
+  border-left: 3px solid #2865a0;
+}
+
+.contribution-category-hint strong {
+  color: #23465f;
+  font-size: 13px;
+}
+
+.contribution-category-hint p {
+  margin: 7px 0 0;
+  color: #647987;
+  font-size: 12px;
+  line-height: 1.7;
+}

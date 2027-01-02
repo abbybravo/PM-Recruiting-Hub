@@ -3,5 +3,8 @@
   "version": "1.0.0",
   "scripts": {
     "generate": "node scripts/generate-pages.js"
+  },
+  "dependencies": {
+    "lucide-react": "^1.97.0"
   }
 }
